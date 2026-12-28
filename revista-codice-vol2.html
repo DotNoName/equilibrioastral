@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Revista Códice • Vol. II: La Medicina de los Elementos • Equilibrio Astral</title>
+  <meta name="description" content="Volumen II de Revista Códice: plantas adaptógenas ancestrales, psicología de la nutrición antiinflamatoria y diseño de espacios domésticos para restaurar la calma mental.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'wellness-bg': '#fbf9f5',
+            'wellness-surface': '#f4efe8',
+            'wellness-card': '#ffffff',
+            'sage-dark': '#485648',
+            'sage-accent': '#6c7e6c',
+            'sage-light': '#e8ede7',
+            'terracotta-accent': '#c27653',
+            'terracotta-light': '#f5eae4',
+            'ochre-accent': '#b8914f',
+            'ochre-light': '#f7f0e1',
+            'slate-mist': '#6b7e86',
+            'slate-mist-light': '#e8eff1',
+            'text-dark': '#23201d',
+            'text-body': '#524c46',
+            'text-subtle': '#877f76',
+            'border-light': '#e6dfd5',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    @media print {
+      @page {
+        margin: 1.3cm;
+        size: letter portrait;
+      }
+      .no-print { display: none !important; }
+      body {
+        background-color: #fbf9f5 !important;
+        color: #23201d !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .page-break { page-break-before: always; break-before: page; }
+      .avoid-break { page-break-inside: avoid; break-inside: avoid; }
+      .cover-section { min-height: 92vh !important; }
+    }
+    .drop-cap::first-letter {
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-size: 3.4rem;
+      line-height: 0.85;
+      float: left;
+      padding-right: 0.5rem;
+      padding-top: 0.15rem;
+      color: #c27653;
+      font-weight: 500;
+    }
+  </style>
+</head>
+<body class="bg-wellness-bg text-text-dark font-sans selection:bg-sage-light selection:text-sage-dark antialiased">
+
+  <!-- Barra Superior de Navegación e Impresión -->
+  <header class="no-print sticky top-0 z-50 bg-wellness-bg/95 backdrop-blur-md border-b border-border-light py-4 px-6">
+    <div class="max-w-4xl mx-auto flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3 text-xs sm:text-sm">
+        <a href="descarga.html" class="text-xs uppercase tracking-wider text-text-subtle hover:text-text-dark transition-colors">
+          ← Descargas
+        </a>
+        <span class="text-border-light">|</span>
+        <a href="revista-codice-vol1.html" class="text-xs uppercase tracking-wider text-sage-dark hover:text-terracotta-accent transition-colors">
+          Vol. I
+        </a>
+        <span class="text-border-light">|</span>
+        <span class="font-serif text-base sm:text-lg font-medium text-text-dark">Revista Códice • Vol. II</span>
+      </div>
+      <button onclick="window.print()" class="bg-sage-dark hover:bg-sage-accent text-white px-5 py-2 rounded-full text-xs font-semibold tracking-wider uppercase transition-colors shadow-sm flex items-center gap-2 cursor-pointer">
+        <span>🖨️ Guardar en PDF / Imprimir</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- CONTENIDO DE LA REVISTA (FORMATO EDITORIAL) -->
+  <main class="max-w-3xl mx-auto px-6 py-10 sm:py-16">
+
+    <!-- PORTADA DE LA REVISTA -->
+    <section class="cover-section min-h-[85vh] flex flex-col justify-between py-10 sm:py-12 border-b-2 border-border-light text-center">
+      <div class="pt-4">
+        <div class="inline-block px-4 py-1 rounded-full bg-terracotta-light text-terracotta-accent text-[11px] font-semibold uppercase tracking-[0.22em] mb-6 border border-terracotta-accent/20">
+          Volumen II • Edición de los Elementos
+        </div>
+        <h1 class="font-serif text-6xl sm:text-8xl text-text-dark font-normal tracking-tight mb-2 leading-none">
+          CÓDICE
+        </h1>
+        <p class="font-serif italic text-xl sm:text-3xl text-terracotta-accent mt-2">
+          Cuadernos de Sabiduría Ancestral, Ciencia &amp; Ritmo
+        </p>
+      </div>
+
+      <!-- Tarjeta Central de Portada -->
+      <div class="my-10 p-8 sm:p-12 rounded-[2.5rem] bg-gradient-to-b from-[#f5eae4]/70 via-[#f4efe8] to-[#e8ede7]/80 border border-border-light max-w-lg mx-auto shadow-sm text-center avoid-break">
+        <!-- Emblema SVG Minimalista de los 4 Elementos -->
+        <div class="w-24 h-24 rounded-full bg-wellness-card border border-border-light mx-auto flex items-center justify-center mb-6 shadow-sm">
+          <svg class="w-16 h-16" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="50" cy="50" r="42" stroke="#e6dfd5" stroke-width="1"/>
+            <!-- Cuatro pétalos / órbitas elementales -->
+            <circle cx="50" cy="34" r="16" stroke="#c27653" stroke-width="1.3" stroke-opacity="0.85"/>
+            <circle cx="66" cy="50" r="16" stroke="#6b7e86" stroke-width="1.3" stroke-opacity="0.85"/>
+            <circle cx="50" cy="66" r="16" stroke="#485648" stroke-width="1.3" stroke-opacity="0.85"/>
+            <circle cx="34" cy="50" r="16" stroke="#b8914f" stroke-width="1.3" stroke-opacity="0.85"/>
+            <circle cx="50" cy="50" r="3.5" fill="#485648"/>
+          </svg>
+        </div>
+
+        <p class="text-[11px] uppercase tracking-[0.22em] text-sage-dark font-semibold mb-2">
+          Dossier Principal
+        </p>
+        <h2 class="font-serif text-3xl sm:text-4xl text-text-dark font-medium leading-tight mb-4">
+          La Medicina de los Elementos
+        </h2>
+        <p class="text-xs sm:text-sm text-text-body font-light leading-relaxed max-w-sm mx-auto">
+          Plantas adaptógenas ancestrales, psicología de la nutrición antiinflamatoria y el diseño de espacios domésticos para restaurar la calma mental.
+        </p>
+
+        <div class="mt-6 pt-5 border-t border-border-light/80 flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-[10px] uppercase tracking-[0.18em] text-text-subtle font-medium">
+          <span>Tierra</span>
+          <span class="text-terracotta-accent">•</span>
+          <span>Agua</span>
+          <span class="text-sage-accent">•</span>
+          <span>Fuego</span>
+          <span class="text-ochre-accent">•</span>
+          <span>Aire</span>
+        </div>
+      </div>
+
+      <div class="border-t border-border-light pt-6 flex items-center justify-between text-[11px] sm:text-xs text-text-subtle uppercase tracking-widest px-2 sm:px-4">
+        <span>Publicación Digital</span>
+        <span>Equilibrio Astral</span>
+        <span>Año 2026</span>
+      </div>
+    </section>
+
+    <!-- CARTA EDITORIAL & SUMARIO -->
+    <section class="py-12 border-b border-border-light page-break">
+      <span class="text-xs uppercase tracking-widest text-sage-dark font-semibold block mb-2">Carta de Apertura</span>
+      <h2 class="font-serif text-3xl sm:text-4xl text-text-dark font-medium mb-6 leading-snug">
+        Habitar el cuerpo como quien cuida una casa
+      </h2>
+
+      <p class="font-serif text-xl sm:text-2xl text-text-dark italic leading-relaxed mb-6 font-light border-l-2 border-terracotta-accent/50 pl-5">
+        "Si en el primer volumen aprendimos a escuchar el pulso del tiempo, en estas páginas nos detenemos en la materia que lo sostiene: el plato, la taza, la luz del cuarto y la quietud del suelo."
+      </p>
+
+      <p class="drop-cap text-sm sm:text-base text-text-body font-light leading-relaxed mb-4">
+        Existe una creencia extendida de que el agotamiento moderno es un problema puramente mental —una falta de disciplina, de organización o de voluntad—. Sin embargo, cuando observamos con honestidad cómo vivimos durante una semana cualquiera, el panorama es distinto: desayunamos con prisas frente a una pantalla fría, bebemos estimulantes para sostener un ritmo que el cuerpo no pidió, comemos entre correos urgentes y habitamos habitaciones iluminadas con luz de quirófano hasta la medianoche.
+      </p>
+
+      <p class="text-sm sm:text-base text-text-body font-light leading-relaxed mb-4">
+        Las tradiciones antiguas de la medicina —desde la herbolaria mesoamericana hasta el Ayurveda y la filosofía mediterránea— nunca separaron la serenidad del ánimo de lo material. Sabían que una raíz amarga calma la agitación, que el calor de un caldo sosiega el miedo y que la sombra templada de un patio permite pensar mejor. La ciencia contemporánea, a través de la psicobiótica, la farmacología botánica y la neuroarquitectura, está traduciendo esas mismas intuiciones a un lenguaje verificable.
+      </p>
+
+      <p class="text-sm sm:text-base text-text-body font-light leading-relaxed mb-10">
+        Este segundo volumen de <em>Códice</em> reúne esa convergencia con los pies en la tierra: sin promesas milagrosas, sin restricciones extremas y con un profundo respeto por el ritmo real de una vida cotidiana.
+      </p>
+
+      <!-- Sumario Editorial -->
+      <div class="p-6 sm:p-8 rounded-3xl bg-wellness-surface border border-border-light avoid-break">
+        <div class="flex items-center justify-between border-b border-border-light pb-3 mb-5">
+          <h3 class="font-serif text-2xl text-text-dark font-medium">Sumario del Volumen II</h3>
+          <span class="text-[10px] uppercase tracking-[0.2em] text-text-subtle font-semibold">5 Cuadernos</span>
+        </div>
+
+        <ol class="space-y-3 text-xs sm:text-sm">
+          <li class="flex items-baseline justify-between gap-4 border-b border-dotted border-border-light pb-2">
+            <div>
+              <span class="font-mono text-xs text-terracotta-accent font-semibold mr-2">01</span>
+              <span class="text-text-dark font-medium">La Medicina de los Cuatro Elementos</span>
+            </div>
+            <span class="text-text-subtle font-light shrink-0 hidden sm:inline">Mapa Somático</span>
+          </li>
+          <li class="flex items-baseline justify-between gap-4 border-b border-dotted border-border-light pb-2">
+            <div>
+              <span class="font-mono text-xs text-sage-dark font-semibold mr-2">02</span>
+              <span class="text-text-dark font-medium">Plantas Adaptógenas Ancestrales</span>
+            </div>
+            <span class="text-text-subtle font-light shrink-0 hidden sm:inline">Etnobotánica &amp; Evidencia</span>
+          </li>
+          <li class="flex items-baseline justify-between gap-4 border-b border-dotted border-border-light pb-2">
+            <div>
+              <span class="font-mono text-xs text-ochre-accent font-semibold mr-2">03</span>
+              <span class="text-text-dark font-medium">Psicología de la Nutrición Antiinflamatoria</span>
+            </div>
+            <span class="text-text-subtle font-light shrink-0 hidden sm:inline">Eje Intestino-Cerebro</span>
+          </li>
+          <li class="flex items-baseline justify-between gap-4 border-b border-dotted border-border-light pb-2">
+            <div>
+              <span class="font-mono text-xs text-slate-mist font-semibold mr-2">04</span>
+              <span class="text-text-dark font-medium">Arquitectura de la Calma Doméstica</span>
+            </div>
+            <span class="text-text-subtle font-light shrink-0 hidden sm:inline">Neuroarquitectura</span>
+          </li>
+          <li class="flex items-baseline justify-between gap-4">
+            <div>
+              <span class="font-mono text-xs text-terracotta-accent font-semibold mr-2">05</span>
+              <span class="text-text-dark font-medium">El Ritual de los 15 Minutos del Ocaso</span>
+            </div>
+            <span class="text-text-subtle font-light shrink-0 hidden sm:inline">Práctica Guiada</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- CUADERNO 01: LOS CUATRO ELEMENTOS -->
+    <section class="py-12 border-b border-border-light page-break">
+      <div class="flex items-center gap-2 text-xs uppercase tracking-widest text-sage-dark font-semibold mb-2">
+        <span>Cuaderno 01</span>
+        <span>•</span>
+        <span>Cosmovisión Aplicada</span>
+      </div>
+      <h2 class="font-serif text-3xl sm:text-4xl text-text-dark font-medium mb-4">
+        La Medicina de los Cuatro Elementos
+      </h2>
+
+      <p class="text-sm sm:text-base text-text-body font-light leading-relaxed mb-8">
+        Antes de que existieran los laboratorios modernos, las culturas agrícolas y contemplativas organizaron el bienestar alrededor de cuatro cualidades observables de la naturaleza. Lejos de ser metáforas rígidas, funcionan como un lenguaje sencillo para notar qué le falta —o qué le sobra— a nuestra fisiología en un día concreto.
+      </p>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 avoid-break">
+        <!-- Tierra -->
+        <div class="p-6 bg-wellness-surface rounded-2xl border-l-4 border-l-sage-dark border border-border-light">
+          <div class="flex items-center justify-between mb-2">
+            <h3 class="font-serif text-2xl text-text-dark font-medium">Tierra</h3>
+            <span class="text-[10px] uppercase tracking-widest text-sage-dark font-semibold bg-sage-light px-2.5 py-0.5 rounded-full">Sostén</span>
+          </div>
+          <p class="text-xs text-text-body font-light leading-relaxed mb-3">
+            Se relaciona con la estructura, la estabilidad y el anclaje físico. Cuando falta tierra aparece la dispersión mental y la fatiga ansiosa.
+          </p>
+          <p class="text-xs text-text-dark font-normal">
+            <strong class="text-sage-dark">Traducción cotidiana:</strong> raíces y legumbres, horarios constantes, contacto descalzo con el suelo, orden visual básico.
+          </p>
+        </div>
+
+        <!-- Agua -->
+        <div class="p-6 bg-wellness-surface rounded-2xl border-l-4 border-l-slate-mist border border-border-light">
+          <div class="flex items-center justify-between mb-2">
+            <h3 class="font-serif text-2xl text-text-dark font-medium">Agua</h3>
+            <span class="text-[10px] uppercase tracking-widest text-slate-mist font-semibold bg-slate-mist-light px-2.5 py-0.5 rounded-full">Fluidez</span>
+          </div>
+          <p class="text-xs text-text-body font-light leading-relaxed mb-3">
+            Representa la lubricación biológica, la adaptación y la flexibilidad emocional. Cuando escasea surgen la rigidez y la irritabilidad.
+          </p>
+          <p class="text-xs text-text-dark font-normal">
+            <strong class="text-slate-mist">Traducción cotidiana:</strong> hidratación real con electrolitos suaves, infusiones templadas, duchas tibias, descanso líquido.
+          </p>
+        </div>
+
+        <!-- Fuego -->
+        <div class="p-6 bg-wellness-surface rounded-2xl border-l-4 border-l-terracotta-accent border border-border-light">
+          <div class="flex items-center justify-between mb-2">
+            <h3 class="font-serif text-2xl text-text-dark font-medium">Fuego</h3>
+            <span class="text-[10px] uppercase tracking-widest text-terracotta-accent font-semibold bg-terracotta-light px-2.5 py-0.5 rounded-full">Alquimia</span>
+          </div>
+          <p class="text-xs text-text-body font-light leading-relaxed mb-3">
+            Simboliza la digestión, la energía metabólica y la chispa creativa. En exceso produce inflamación e impaciencia; bien regulado, vitalidad serena.
+          </p>
+          <p class="text-xs text-text-dark font-normal">
+            <strong class="text-terracotta-accent">Traducción cotidiana:</strong> especias antiinflamatorias (cúrcuma, jengibre), comidas tibias, luz ámbar al anochecer.
+          </p>
+        </div>
+
+        <!-- Aire -->
+        <div class="p-6 bg-wellness-surface rounded-2xl border-l-4 border-l-ochre-accent border border-border-light">
+          <div class="flex items-center justify-between mb-2">
+            <h3 class="font-serif text-2xl text-text-dark font-medium">Aire</h3>
+            <span class="text-[10px] uppercase tracking-widest text-ochre-accent font-semibold bg-ochre-light px-2.5 py-0.5 rounded-full">Espacio</span>
+          </div>
+          <p class="text-xs text-text-body font-light leading-relaxed mb-3">
+            Gobierna el intercambio gaseoso, la claridad atencional y la ligereza. Cuando se vicia, la mente se siente congestionada y ruidosa.
+          </p>
+          <p class="text-xs text-text-dark font-normal">
+            <strong class="text-ochre-accent">Traducción cotidiana:</strong> ventilación cruzada, respiración con exhalación lenta, pausas de silencio sin auriculares.
+          </p>
+        </div>
+      </div>
+
+      <p class="text-xs sm:text-sm text-text-subtle italic font-serif text-center mt-8">
+        La salud no es la ausencia de movimiento, sino la proporción amable entre los cuatro elementos.
+      </p>
+    </section>
+
+    <!-- CUADERNO 02: PLANTAS ADAPTÓGENAS ANCESTRALES -->
+    <section class="py-12 border-b border-border-light page-break">
+      <div class="flex items-center gap-2 text-xs uppercase tracking-widest text-terracotta-accent font-semibold mb-2">
+        <span>Cuaderno 02</span>
+        <span>•</span>
+        <span>Etnobotánica &amp; Fisiología del Estrés</span>
+      </div>
+      <h2 class="font-serif text-3xl sm:text-4xl text-text-dark font-medium mb-4">
+        Plantas Adaptógenas: Entre la Raíz y el Laboratorio
+      </h2>
+
+      <p class="text-sm sm:text-base text-text-body font-light leading-relaxed mb-4">
+        El término <em>adaptógeno</em> fue acuñado a mediados del siglo XX por el farmacólogo Nikolái Lazarev y desarrollado posteriormente por Israel Brekhman. A diferencia de un estimulante brusco —que pide energía prestada al sistema nervioso— o un sedante fuerte, una planta adaptógena cumple tres criterios clásicos: ofrece una respuesta <strong>no específica</strong> frente al estrés, ayuda a <strong>normalizar</strong> funciones fisiológicas alteradas y presenta un perfil de <strong>baja toxicidad</strong> en dosis tradicionales.
+      </p>
+
+      <p class="text-sm sm:text-base text-text-body font-light leading-relaxed mb-8">
+        Lo fascinante es que esta categoría moderna coincide con las hierbas más respetadas de sistemas milenarios: la tradición ayurvédica de la India, la herbolaria de los montes asiáticos y las infusiones calmantes de América.
+      </p>
+
+      <!-- Fichas Botánicas -->
+      <div class="space-y-4">
+
+        <article class="p-6 bg-wellness-card rounded-2xl border border-border-light shadow-sm avoid-break">
+          <div class="flex flex-wrap items-baseline justify-between gap-2 mb-2">
+            <div>
+              <h3 class="font-serif text-2xl text-text-dark font-medium">Ashwagandha</h3>
+              <p class="text-xs italic text-text-subtle">Withania somnifera • Tradición Ayurvédica</p>
+            </div>
+            <span class="text-[10px] uppercase tracking-wider bg-sage-light text-sage-dark px-2.5 py-1 rounded-full font-semibold">Calma &amp; Descanso</span>
+          </div>
+          <p class="text-xs sm:text-sm text-text-body font-light leading-relaxed">
+            Su raíz concentra <strong>withanólidos</strong>, lactonas esteroideas vegetales que participan en la modulación del eje HPA (el mismo que analizamos en el Vol. I). Diversos ensayos clínicos en adultos con estrés crónico reportan disminuciones moderadas en el cortisol salival y en la ansiedad percibida. Suele emplearse en polvo tibio o extracto estandarizado al final de la tarde.
+          </p>
+        </article>
+
+        <article class="p-6 bg-wellness-card rounded-2xl border border-border-light shadow-sm avoid-break">
+          <div class="flex flex-wrap items-baseline justify-between gap-2 mb-2">
+            <div>
+              <h3 class="font-serif text-2xl text-text-dark font-medium">Rodiola</h3>
+              <p class="text-xs italic text-text-subtle">Rhodiola rosea • Tradición Nórdica y Siberiana</p>
+            </div>
+            <span class="text-[10px] uppercase tracking-wider bg-ochre-light text-ochre-accent px-2.5 py-1 rounded-full font-semibold">Foco &amp; Fatiga</span>
+          </div>
+          <p class="text-xs sm:text-sm text-text-body font-light leading-relaxed">
+            Crece en suelos fríos y altitudes elevadas; de ahí su resiliencia. Sus compuestos clave (<strong>rosavinas y salidrósidos</strong>) se han estudiado por su capacidad de atenuar la fatiga mental durante periodos de alta demanda intelectual, sin generar el nerviosismo pico de la cafeína excesiva. Conviene tomarla por la mañana para no interferir con el sueño.
+          </p>
+        </article>
+
+        <article class="p-6 bg-wellness-card rounded-2xl border border-border-light shadow-sm avoid-break">
+          <div class="flex flex-wrap items-baseline justify-between gap-2 mb-2">
+            <div>
+              <h3 class="font-serif text-2xl text-text-dark font-medium">Albahaca Sagrada (Tulsi)</h3>
+              <p class="text-xs italic text-text-subtle">Ocimum tenuiflorum • Tradición del Sur de Asia</p>
+            </div>
+            <span class="text-[10px] uppercase tracking-wider bg-terracotta-light text-terracotta-accent px-2.5 py-1 rounded-full font-semibold">Alivio Cotidiano</span>
+          </div>
+          <p class="text-xs sm:text-sm text-text-body font-light leading-relaxed">
+            A diferencia de otras raíces más potentes, el tulsi se disfruta como una infusión cotidiana aromática y amable. Contiene <strong>eugenol, ácido ursólico y polifenoles</strong> antioxidantes. La evidencia preliminar sugiere un apoyo suave al estado de ánimo y al equilibrio metabólico, además del valor sensorial que aporta el simple acto de beber una taza fragante.
+          </p>
+        </article>
+
+        <article class="p-6 bg-wellness-card rounded-2xl border border-border-light shadow-sm avoid-break">
+          <div class="flex flex-wrap items-baseline justify-between gap-2 mb-2">
+            <div>
+              <h3 class="font-serif text-2xl text-text-dark font-medium">Melena de León</h3>
+              <p class="text-xs italic text-text-subtle">Hericium erinaceus • Hongo Funcional Tradicional</p>
+            </div>
+            <span class="text-[10px] uppercase tracking-wider bg-slate-mist-light text-slate-mist px-2.5 py-1 rounded-full font-semibold">Claridad Cognitiva</span>
+          </div>
+          <p class="text-xs sm:text-sm text-text-body font-light leading-relaxed">
+            Aunque técnicamente es un hongo culinario-medicinal y no una planta adaptógena clásica, suele agruparse con ellas. Aporta <strong>hericenonas y erinacinas</strong>, moléculas investigadas por su posible relación con el factor de crecimiento nervioso (NGF). La evidencia humana sigue siendo preliminar pero prometedora para el enfoque y el eje intestino-cerebro.
+          </p>
+        </article>
+
+        <article class="p-6 bg-wellness-surface rounded-2xl border border-border-light avoid-break">
+          <div class="flex flex-wrap items-baseline justify-between gap-2 mb-2">
+            <div>
+              <h3 class="font-serif text-2xl text-text-dark font-medium">El Puente Mesoamericano: Pericón &amp; Toronjil</h3>
+              <p class="text-xs italic text-text-subtle">Tagetes lucida &amp; Melissa officinalis • Herbolaria de Tierra y Sol</p>
+            </div>
+            <span class="text-[10px] uppercase tracking-wider bg-sage-light text-sage-dark px-2.5 py-1 rounded-full font-semibold">Nervinas Calmantes</span>
+          </div>
+          <p class="text-xs sm:text-sm text-text-body font-light leading-relaxed">
+            No hace falta buscar siempre lejos para encontrar aliados de la calma. En México y América Latina, el <em>pericón</em> (<em>Tagetes lucida</em>, de aroma anisado) y el <em>toronjil</em> (<em>Melissa officinalis</em> y <em>Agastache mexicana</em>) se han preparado históricamente en infusión para reconfortar el estómago tenso y serenar el ánimo tras un día agitado. Hoy sabemos que sus aceites esenciales interactúan suavemente con los receptores GABA y favorecen la relajación digestiva.
+          </p>
+        </article>
+
+      </div>
+
+      <!-- Tabla Rápida -->
+      <div class="mt-8 overflow-x-auto rounded-2xl border border-border-light bg-wellness-card avoid-break">
+        <table class="w-full text-left text-xs sm:text-sm border-collapse">
+          <thead class="bg-wellness-surface text-text-dark border-b border-border-light">
+            <tr>
+              <th class="py-3 px-4 font-semibold text-[11px] uppercase tracking-wider">Botánico</th>
+              <th class="py-3 px-4 font-semibold text-[11px] uppercase tracking-wider">Franja Ideal</th>
+              <th class="py-3 px-4 font-semibold text-[11px] uppercase tracking-wider">Formato Habitual</th>
+              <th class="py-3 px-4 font-semibold text-[11px] uppercase tracking-wider">Elemento</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-border-light text-text-body font-light">
+            <tr>
+              <td class="py-3 px-4 font-medium text-text-dark">Rodiola</td>
+              <td class="py-3 px-4">Mañana (antes de mediodía)</td>
+              <td class="py-3 px-4">Extracto estandarizado</td>
+              <td class="py-3 px-4">Fuego / Aire</td>
+            </tr>
+            <tr>
+              <td class="py-3 px-4 font-medium text-text-dark">Melena de León</td>
+              <td class="py-3 px-4">Mañana o media tarde</td>
+              <td class="py-3 px-4">Salteado o polvo de cuerpo fructífero</td>
+              <td class="py-3 px-4">Tierra / Aire</td>
+            </tr>
+            <tr>
+              <td class="py-3 px-4 font-medium text-text-dark">Tulsi / Toronjil</td>
+              <td class="py-3 px-4">Tarde / transición</td>
+              <td class="py-3 px-4">Infusión de hoja seca (5–8 min tapada)</td>
+              <td class="py-3 px-4">Agua</td>
+            </tr>
+            <tr>
+              <td class="py-3 px-4 font-medium text-text-dark">Ashwagandha</td>
+              <td class="py-3 px-4">Atardecer o noche</td>
+              <td class="py-3 px-4">Polvo en bebida tibia o cápsula</td>
+              <td class="py-3 px-4">Tierra</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Nota de Responsabilidad -->
+      <div class="mt-6 p-5 rounded-2xl bg-terracotta-light/60 border border-terracotta-accent/25 text-xs text-text-body leading-relaxed avoid-break">
+        <strong class="text-terracotta-accent uppercase tracking-wider text-[11px] block mb-1">Nota de Uso Consciente</strong>
+        Los extractos botánicos son coadyuvantes, no sustitutos del sueño, la alimentación ni la atención médica. Si estás embarazada, lactando, presentas trastornos tiroideos, enfermedades autoinmunes o tomas medicación (en especial sedantes, antidepresivos o anticoagulantes), consulta siempre con un profesional de salud antes de incorporar suplementos.
+      </div>
+    </section>
+
+    <!-- CUADERNO 03: PSICOLOGÍA DE LA NUTRICIÓN ANTIINFLAMATORIA -->
+    <section class="py-12 border-b border-border-light page-break">
+      <div class="flex items-center gap-2 text-xs uppercase tracking-widest text-ochre-accent font-semibold mb-2">
+        <span>Cuaderno 03</span>
+        <span>•</span>
+        <span>Psicobiótica &amp; Relación con la Comida</span>
+      </div>
+      <h2 class="font-serif text-3xl sm:text-4xl text-text-dark font-medium mb-4">
+        Psicología de la Nutrición Antiinflamatoria
+      </h2>
+
+      <p class="text-sm sm:text-base text-text-body font-light leading-relaxed mb-4">
+        Comer no es únicamente sumar calorías o macronutrientes: es una conversación bioquímica constante entre nuestro entorno, nuestras bacterias intestinales y nuestro estado de ánimo. El intestino alberga cientos de millones de neuronas propias y se comunica de forma bidireccional con el encéfalo a través del <strong>nervio vago</strong>, hormonas digestivas y mediadores inmunológicos.
+      </p>
+
+      <p class="text-sm sm:text-base text-text-body font-light leading-relaxed mb-6">
+        Cuando una dieta se compone mayormente de ultraprocesados, azúcares rápidos y grasas oxidadas, favorece una <strong>inflamación de bajo grado</strong>. Las citoquinas inflamatorias no se quedan en el abdomen: envían señales sutiles al cerebro que se traducen en niebla mental, fatiga persistente y mayor vulnerabilidad al estrés. En cambio, las fibras vegetales fermentan en el colon generando ácidos grasos de cadena corta —como el <strong>butirato</strong>—, que ayudan a proteger la barrera intestinal y a modular la respuesta inflamatoria.
+      </p>
+
+      <!-- El Factor Psicológico -->
+      <div class="p-6 bg-sage-light/65 rounded-2xl border border-sage-accent/25 mb-8 avoid-break">
+        <h3 class="font-serif text-2xl text-sage-dark font-medium mb-2">
+          Por qué el miedo a la comida también inflama
+        </h3>
+        <p class="text-xs sm:text-sm text-text-body font-light leading-relaxed">
+          La psicología de la alimentación advierte un efecto paradójico: convertir cada comida en un examen moral eleva la ansiedad y el cortisol, lo cual entorpece la digestión. Una nutrición antiinflamatoria sostenible no nace de la <strong>prohibición punitiva</strong>, sino de la <strong>adición amable</strong>: en lugar de vigilar qué quitar hoy, pregúntate qué color, qué fibra o qué grasa noble puedes sumar a tu plato.
+        </p>
+      </div>
+
+      <!-- Los 4 Pilares de la Despensa -->
+      <h3 class="font-serif text-2xl text-text-dark font-medium mb-4">
+        La Despensa de los Cuatro Pilares
+      </h3>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8 avoid-break">
+        <div class="p-5 rounded-2xl bg-wellness-surface border border-border-light">
+          <span class="text-[11px] uppercase tracking-wider font-semibold text-terracotta-accent block mb-1">1. Polifenoles &amp; Pigmentos</span>
+          <p class="text-xs text-text-body font-light leading-relaxed">
+            Frutos rojos, cacao puro, cúrcuma (con una pizca de pimienta negra para favorecer la absorción de la curcumina), jengibre fresco, té verde y hojas verde oscuro. Protegen el tejido frente al estrés oxidativo.
+          </p>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-wellness-surface border border-border-light">
+          <span class="text-[11px] uppercase tracking-wider font-semibold text-sage-dark block mb-1">2. Grasas Estructurales</span>
+          <p class="text-xs text-text-body font-light leading-relaxed">
+            Aceite de oliva extra virgen, aguacate, nueces, semillas de chía o linaza molida y pescados grasos pequeños. Aportan ácidos grasos monoinsaturados y omega-3 esenciales para las membranas neuronales.
+          </p>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-wellness-surface border border-border-light">
+          <span class="text-[11px] uppercase tracking-wider font-semibold text-ochre-accent block mb-1">3. Fibra Prebiótica &amp; Fermentos</span>
+          <p class="text-xs text-text-body font-light leading-relaxed">
+            Avena integral, legumbres bien remojadas, plátano ligeramente verde, ajo, cebolla y alimentos fermentados vivos (yogur natural sin azúcar, kéfir o col fermentada) que alimentan la diversidad microbiana.
+          </p>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-wellness-surface border border-border-light">
+          <span class="text-[11px] uppercase tracking-wider font-semibold text-slate-mist block mb-1">4. Crononutrición &amp; Quietud</span>
+          <p class="text-xs text-text-body font-light leading-relaxed">
+            Comer sin pantallas cuando sea posible, masticar despacio para activar la fase cefálica de la digestión y cenar ligero entre dos y tres horas antes de acostarse para respetar la reparación nocturna.
+          </p>
+        </div>
+      </div>
+
+      <!-- Receta Editorial Cozy -->
+      <div class="p-6 sm:p-8 rounded-3xl bg-gradient-to-br from-[#f7f0e1] via-[#fbf9f5] to-[#f5eae4]/70 border border-ochre-accent/25 avoid-break">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+          <span class="text-[11px] uppercase tracking-[0.2em] text-ochre-accent font-semibold">Receta de Botica Doméstica</span>
+          <span class="text-[11px] text-text-subtle">5 minutos • 1 taza</span>
+        </div>
+        <h4 class="font-serif text-2xl sm:text-3xl text-text-dark font-medium mb-3">
+          Infusión Dorada de Cúrcuma &amp; Jengibre
+        </h4>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 text-xs sm:text-sm text-text-body font-light leading-relaxed">
+          <div>
+            <p class="font-semibold text-text-dark text-xs uppercase tracking-wider mb-2">Ingredientes</p>
+            <ul class="space-y-1 list-disc list-inside">
+              <li>250 ml de bebida vegetal de avena o almendra (o leche entera)</li>
+              <li>½ cucharadita de cúrcuma en polvo</li>
+              <li>2 rodajas finas de jengibre fresco</li>
+              <li>1 pizca mínima de pimienta negra recién molida</li>
+              <li>1 rama pequeña de canela y miel opcional al entibiar</li>
+            </ul>
+          </div>
+          <div>
+            <p class="font-semibold text-text-dark text-xs uppercase tracking-wider mb-2">Preparación</p>
+            <p>
+              Calienta la bebida a fuego bajo sin dejar que hierva con intensidad. Incorpora la cúrcuma, el jengibre, la canela y la pimienta; remueve suavemente durante 4 minutos. Cuela, deja templar un minuto y añade miel solo si la temperatura ya permite sostener la taza cómodamente entre las manos.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CUADERNO 04: DISEÑO DE ESPACIOS DOMÉSTICOS -->
+    <section class="py-12 border-b border-border-light page-break">
+      <div class="flex items-center gap-2 text-xs uppercase tracking-widest text-slate-mist font-semibold mb-2">
+        <span>Cuaderno 04</span>
+        <span>•</span>
+        <span>Neuroarquitectura &amp; Psicología Ambiental</span>
+      </div>
+      <h2 class="font-serif text-3xl sm:text-4xl text-text-dark font-medium mb-4">
+        Arquitectura de la Calma Doméstica
+      </h2>
+
+      <p class="text-sm sm:text-base text-text-body font-light leading-relaxed mb-4">
+        Tendemos a pensar que la habitación donde vivimos es un simple telón de fondo pasivo. La <strong>psicología ambiental</strong> y la neuroarquitectura muestran lo contrario: el sistema nervioso evalúa constantemente el espacio en busca de seguridad, orientación y descanso. Las superficies abarrotadas, la iluminación cenital fría y el eco constante generan micro-cargas de atención involuntaria que erosionan nuestra energía antes de notar por qué.
+      </p>
+
+      <p class="text-sm sm:text-base text-text-body font-light leading-relaxed mb-8">
+        Transformar una casa en un refugio restaurador no exige una reforma costosa ni un catálogo minimalista de revista. Basta con ajustar cinco variables sensoriales que conversan directamente con nuestra fisiología.
+      </p>
+
+      <!-- 5 Principios -->
+      <div class="space-y-4 mb-8">
+        <div class="flex items-start gap-4 p-5 rounded-2xl bg-wellness-card border border-border-light avoid-break">
+          <span class="font-serif text-3xl text-terracotta-accent leading-none shrink-0 w-8 text-center">I</span>
+          <div>
+            <h3 class="font-serif text-xl text-text-dark font-medium mb-1">Iluminación por Capas y Temperatura Cálida</h3>
+            <p class="text-xs sm:text-sm text-text-body font-light leading-relaxed">
+              Al atardecer, apaga las luces blancas del techo (4000K–6500K) y enciende lámparas bajas de mesa o pie con bombillas cálidas (2200K–2700K). El ángulo inferior imita el ocaso natural y envía a la retina una señal biológica de recogimiento.
+            </p>
+          </div>
+        </div>
+
+        <div class="flex items-start gap-4 p-5 rounded-2xl bg-wellness-card border border-border-light avoid-break">
+          <span class="font-serif text-3xl text-sage-dark leading-none shrink-0 w-8 text-center">II</span>
+          <div>
+            <h3 class="font-serif text-xl text-text-dark font-medium mb-1">Biofilia y Fractales Naturales</h3>
+            <p class="text-xs sm:text-sm text-text-body font-light leading-relaxed">
+              La presencia de plantas vivas, madera sin barnices plastificados, piedra, cerámica mate o lino introduce patrones fractales suaves. La mirada humana procesa estas formas orgánicas con menos esfuerzo visual que los ángulos rígidos y sintéticos.
+            </p>
+          </div>
+        </div>
+
+        <div class="flex items-start gap-4 p-5 rounded-2xl bg-wellness-card border border-border-light avoid-break">
+          <span class="font-serif text-3xl text-ochre-accent leading-none shrink-0 w-8 text-center">III</span>
+          <div>
+            <h3 class="font-serif text-xl text-text-dark font-medium mb-1">Horizontes Despejados (Carga Visual)</h3>
+            <p class="text-xs sm:text-sm text-text-body font-light leading-relaxed">
+              Cada objeto suelto en una mesa se convierte en un recordatorio pendiente en la corteza visual. No necesitas ocultar tu vida entera: elige <strong>una sola superficie sagrada</strong> —la mesa de noche o el rincón del té— y mantenla siempre libre de cables, recibos y pantallas.
+            </p>
+          </div>
+        </div>
+
+        <div class="flex items-start gap-4 p-5 rounded-2xl bg-wellness-card border border-border-light avoid-break">
+          <span class="font-serif text-3xl text-slate-mist leading-none shrink-0 w-8 text-center">IV</span>
+          <div>
+            <h3 class="font-serif text-xl text-text-dark font-medium mb-1">Háptica y Acústica Suave</h3>
+            <p class="text-xs sm:text-sm text-text-body font-light leading-relaxed">
+              Las telas pesadas (cortinas, mantas de algodón o lana, alfombras) cumplen una doble función: absorben la reverberación sonora que agota al oído y ofrecen estímulos táctiles que favorecen la sensación de abrigo físico.
+            </p>
+          </div>
+        </div>
+
+        <div class="flex items-start gap-4 p-5 rounded-2xl bg-wellness-card border border-border-light avoid-break">
+          <span class="font-serif text-3xl text-terracotta-accent leading-none shrink-0 w-8 text-center">V</span>
+          <div>
+            <h3 class="font-serif text-xl text-text-dark font-medium mb-1">Aromas Limpios y Ventilación</h3>
+            <p class="text-xs sm:text-sm text-text-body font-light leading-relaxed">
+              La renovación del aire interior reduce la sensación de embotamiento. Antes de encender cualquier incienso o vela (prefiere cera vegetal o de abeja sin fragancias sintéticas intensas), abre las ventanas diez minutos para permitir el paso del aire exterior.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Checklist Imprimible de Auditoría Doméstica -->
+      <div class="p-6 sm:p-7 rounded-3xl bg-wellness-surface border border-border-light avoid-break">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4 pb-3 border-b border-border-light">
+          <div>
+            <span class="text-[10px] uppercase tracking-[0.2em] text-sage-dark font-semibold block">Ficha Práctica Imprimible</span>
+            <h4 class="font-serif text-2xl text-text-dark font-medium">Auditoría de Calma en tu Habitación</h4>
+          </div>
+          <span class="text-xs text-text-subtle">Marca lo que ya existe en tu espacio</span>
+        </div>
+
+        <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs sm:text-sm text-text-body font-light">
+          <li class="flex items-start gap-2.5">
+            <span class="inline-block w-4 h-4 mt-0.5 rounded border border-sage-accent/60 bg-wellness-card shrink-0"></span>
+            <span>Al menos una lámpara de luz cálida (baja, no de techo)</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <span class="inline-block w-4 h-4 mt-0.5 rounded border border-sage-accent/60 bg-wellness-card shrink-0"></span>
+            <span>Una planta viva o elemento natural visible al sentarte</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <span class="inline-block w-4 h-4 mt-0.5 rounded border border-sage-accent/60 bg-wellness-card shrink-0"></span>
+            <span>Una superficie horizontal despejada (sin papeles ni cables)</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <span class="inline-block w-4 h-4 mt-0.5 rounded border border-sage-accent/60 bg-wellness-card shrink-0"></span>
+            <span>Un textil natural agradable al tacto (manta, cojín o tapete)</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <span class="inline-block w-4 h-4 mt-0.5 rounded border border-sage-accent/60 bg-wellness-card shrink-0"></span>
+            <span>Oscuridad adecuada para dormir (cortina o antifaz cómodo)</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <span class="inline-block w-4 h-4 mt-0.5 rounded border border-sage-accent/60 bg-wellness-card shrink-0"></span>
+            <span>Un pequeño rincón designado para dejar el teléfono de noche</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CUADERNO 05: PRÁCTICA GUIADA -->
+    <section class="py-12 border-b border-border-light page-break">
+      <div class="flex items-center gap-2 text-xs uppercase tracking-widest text-sage-dark font-semibold mb-2">
+        <span>Cuaderno 05</span>
+        <span>•</span>
+        <span>Práctica Guiada</span>
+      </div>
+      <h2 class="font-serif text-3xl sm:text-4xl text-text-dark font-medium mb-3">
+        El Ritual de los 15 Minutos del Ocaso
+      </h2>
+      <p class="text-sm sm:text-base text-text-body font-light leading-relaxed mb-8">
+        Como contraparte del <em>Ritual de los 7 Minutos del Alba</em> (Vol. I), esta secuencia reúne los cuatro elementos al final de la jornada para indicar al cuerpo que la alerta del día ha terminado.
+      </p>
+
+      <div class="p-7 sm:p-9 rounded-3xl bg-wellness-surface border border-border-light space-y-6 avoid-break">
+        <div class="border-l-2 border-l-ochre-accent pl-5">
+          <span class="text-xs uppercase tracking-wider font-semibold text-ochre-accent block mb-1">Minuto 0 a 3 • Aire (Renovar)</span>
+          <p class="text-xs sm:text-sm text-text-body font-light leading-relaxed">
+            Abre una ventana durante tres minutos y guarda el ordenador fuera de tu vista. De pie, realiza cinco respiraciones en las que la exhalación sea ligeramente más larga que la inhalación (por ejemplo, inhalar en 4 tiempos y exhalar en 6).
+          </p>
+        </div>
+
+        <div class="border-l-2 border-l-terracotta-accent pl-5">
+          <span class="text-xs uppercase tracking-wider font-semibold text-terracotta-accent block mb-1">Minuto 3 a 7 • Fuego (Atenuar)</span>
+          <p class="text-xs sm:text-sm text-text-body font-light leading-relaxed">
+            Apaga la luz blanca principal. Enciende una lámpara ámbar lateral o una vela pequeña lejos de corrientes de aire. Observa cómo la suavidad de la penumbra relaja el ceño y los músculos alrededor de los ojos.
+          </p>
+        </div>
+
+        <div class="border-l-2 border-l-slate-mist pl-5">
+          <span class="text-xs uppercase tracking-wider font-semibold text-slate-mist block mb-1">Minuto 7 a 11 • Agua (Templar)</span>
+          <p class="text-xs sm:text-sm text-text-body font-light leading-relaxed">
+            Prepara una infusión tibia de toronjil, tulsi, manzanilla o tu mezcla dorada. Sostén la taza con ambas manos durante treinta segundos sintiendo el calor en las palmas antes de dar el primer sorbo.
+          </p>
+        </div>
+
+        <div class="border-l-2 border-l-sage-dark pl-5">
+          <span class="text-xs uppercase tracking-wider font-semibold text-sage-dark block mb-1">Minuto 11 a 15 • Tierra (Cerrar)</span>
+          <p class="text-xs sm:text-sm text-text-body font-light leading-relaxed">
+            Toma un cuaderno y escribe tres frases breves, sin adornos ni perfeccionismo:
+          </p>
+          <ol class="mt-2 space-y-1 text-xs sm:text-sm text-text-dark font-serif italic list-decimal list-inside">
+            <li>Un asunto que dejo reposar hasta mañana.</li>
+            <li>Una sensación física agradable que viví hoy.</li>
+            <li>Un gesto pequeño que hará más liviano mi amanecer.</li>
+          </ol>
+        </div>
+      </div>
+
+      <!-- Lecturas Recomendadas -->
+      <div class="mt-10 p-6 rounded-2xl bg-wellness-card border border-border-light text-xs text-text-body avoid-break">
+        <h4 class="text-[11px] uppercase tracking-[0.2em] text-sage-dark font-semibold mb-3">
+          Bibliografía &amp; Referencias de Lectura
+        </h4>
+        <ul class="space-y-1.5 font-light leading-relaxed">
+          <li>• Panossian, A. &amp; Wikman, G. — Revisiones farmacológicas sobre eficacia y mecanismos de los adaptógenos en el estrés.</li>
+          <li>• Mayer, E. — <em>Pensar con el estómago (The Mind-Gut Connection)</em>: comunicación bidireccional entre microbiota, nervio vago y ánimo.</li>
+          <li>• Sternberg, E. — <em>Healing Spaces</em>: evidencia científica sobre luz, sonido, naturaleza y recuperación emocional en arquitectura.</li>
+          <li>• Biblioteca Digital de la Medicina Tradicional Mexicana (UNAM) — Monografías etnobotánicas sobre <em>Tagetes lucida</em> (pericón) y herbolaria nervina.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CONTRAPORTADA EDITORIAL & PRÓXIMO NÚMERO -->
+    <section class="py-16 text-center page-break avoid-break">
+      <div class="inline-block w-12 h-px bg-terracotta-accent/50 mb-6"></div>
+      <span class="text-xs uppercase tracking-[0.22em] text-sage-dark font-semibold block mb-3">
+        ✦ En el Próximo Número
+      </span>
+      <h3 class="font-serif text-3xl sm:text-4xl text-text-dark font-normal mb-3">
+        Códice Vol. III: La Arquitectura del Sueño &amp; el Silencio
+      </h3>
+      <p class="text-xs sm:text-sm text-text-body max-w-md mx-auto font-light leading-relaxed mb-10">
+        Indagaremos en los cronotipos humanos, el papel reparador de las fases REM y profunda, y cómo recuperar la práctica olvidada del silencio voluntario en una cultura hiperconectada.
+      </p>
+
+      <!-- Navegación rápida en pantalla -->
+      <div class="no-print flex flex-wrap items-center justify-center gap-3 mb-10">
+        <a href="revista-codice-vol1.html" class="px-5 py-2.5 rounded-full border border-border-light bg-wellness-surface text-xs uppercase tracking-wider font-semibold text-text-dark hover:border-sage-accent transition-colors">
+          ← Leer Vol. I
+        </a>
+        <a href="diario-4-rumbos.html" class="px-5 py-2.5 rounded-full border border-border-light bg-wellness-surface text-xs uppercase tracking-wider font-semibold text-text-dark hover:border-sage-accent transition-colors">
+          Diario de los 4 Rumbos
+        </a>
+        <a href="descarga.html" class="px-5 py-2.5 rounded-full bg-sage-dark text-white text-xs uppercase tracking-wider font-semibold hover:bg-sage-accent transition-colors">
+          Ir a Descargas
+        </a>
+      </div>
+
+      <div class="inline-block p-6 rounded-2xl bg-wellness-surface border border-border-light max-w-sm text-xs text-text-subtle font-light">
+        <p class="font-serif text-base text-text-dark mb-1 font-medium">Equilibrio Astral • Revista Digital</p>
+        <p>Revista Códice — Volumen II</p>
+        <p class="mt-0.5">© 2026 equilibrioastral.com</p>
+        <p class="mt-2 text-[10px] uppercase tracking-wider text-sage-dark font-semibold">Diseño &amp; Contenido de Bienestar Sin Pseudociencia</p>
+      </div>
+    </section>
+
+  </main>
+
+</body>
+</html>
