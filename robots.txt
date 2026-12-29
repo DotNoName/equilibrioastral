@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+
+# Proteger archivos de entrega/productos digitales y scripts privados
+Disallow: /descarga.html
+Disallow: /manual-calma-somatica.html
+Disallow: /revista-codice-vol1.html
+Disallow: /revista-codice-vol2.html
+Disallow: /guardar_lead.php
+Disallow: /leads_equilibrioastral.csv
+
+Sitemap: https://equilibrioastral.com/sitemap.xml
